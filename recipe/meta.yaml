@@ -4,7 +4,7 @@
 
 package:
   name: r-spscomps
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: a8e3257583507f2a8163e730d94843cc161658dd9298317bd49c2fd55ef4c9d0
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
